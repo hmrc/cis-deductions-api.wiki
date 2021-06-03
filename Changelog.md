@@ -1,0 +1,2 @@
+## 3rd June 2021
+**Extra error scenario added + swapping from stateful to stateless testing behaviour in sandbox** - [v1.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/1.0)<br>
