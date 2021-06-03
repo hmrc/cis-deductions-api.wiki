@@ -1,1 +1,5 @@
-Welcome to the cis-deductions-api wiki!
+# CIS Deductions API Wiki
+
+### [Changelog](https://github.com/hmrc/cis-deductions-api/wiki/Changelog)
+For postman scripts and guides for creating test users and agents, please see:
+### [Self Assessment API Wiki](https://github.com/hmrc/self-assessment-api/wiki)
