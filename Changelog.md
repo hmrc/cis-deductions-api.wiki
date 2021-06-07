@@ -1,3 +1,7 @@
+## 7th June 2021
+
+🔧 Dependency updates & Play 28 migration - No functional changes.
+
 ## 3rd June 2021
 **Testing changes**:
 
